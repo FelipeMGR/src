@@ -33,7 +33,6 @@ const MIGRACOES = [
 export const VERSAO_DO_BANCO = MIGRACOES.length;
 
 export async function migrarBanco(db) {
-    // Configurações da conexão
     await db.execAsync('PRAGMA journal_mode = WAL;');
     await db.execAsync('PRAGMA foreign_keys = ON;');
 
