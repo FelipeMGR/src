@@ -17,6 +17,11 @@ export default function RootLayout() {
             />
 
             <Stack.Screen
+                name="screens/HomeScreen"
+                options={{ headerShown: false }}
+            />
+
+            <Stack.Screen
                 name="screens/CalcularScreen"
                 options={{ title: 'Calcular Drink' }}
             />

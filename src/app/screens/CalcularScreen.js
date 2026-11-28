@@ -10,11 +10,11 @@ import {
 } from 'react-native';
 
 import { bebidasRepository } from '../../../repository';
+import { tratarErro } from '../../../utils/tratarErro';
 import CustomButton from '../../components/CustomButton';
 import CustomInput from '../../components/CustomInput';
 import Header from '../../components/Header';
 import Colors from '../../constants/Colors';
-import { tratarErro } from '../../utils/tratarErro';
 
 export default function CalcularScreen() {
     const [bebidas, setBebidas] = useState([]);

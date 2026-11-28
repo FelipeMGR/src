@@ -8,9 +8,9 @@ import {
 } from 'react-native';
 
 import { drinksRepository } from '../../../repository';
+import { tratarErro } from '../../../utils/tratarErro';
 import Header from '../../components/Header';
 import Colors from '../../constants/Colors';
-import { tratarErro } from '../../utils/tratarErro';
 
 export default function HistoricoScreen() {
     const [historico, setHistorico] = useState([]);
