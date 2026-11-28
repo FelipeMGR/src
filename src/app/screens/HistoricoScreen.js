@@ -16,7 +16,6 @@ export default function HistoricoScreen() {
     const [historico, setHistorico] = useState([]);
     const [carregando, setCarregando] = useState(true);
 
-    // Carrega os drinks salvos (mais recentes primeiro) sempre que a tela ganha foco
     useFocusEffect(
         useCallback(() => {
             let ativo = true;
